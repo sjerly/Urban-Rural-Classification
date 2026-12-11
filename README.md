@@ -13,7 +13,7 @@
 **2026 Data Update**
  2026 File Uses the Following Data:
  
- 1.) 2024 American Community Survey
+ 1.) 2020-2024 American Community Survey
  
  2.) 2021 EPA Walkability Score (https://catalog.data.gov/dataset/walkability-index1)
        -Converted from 2010 Census Block to 2020 Census tract via the weighted (by area) mean of walkability score in overlapping regions
@@ -26,7 +26,7 @@
 **2020 Census Tract Update**
  2020 Census Tracts Uses the Following Data:
  
- 1.) 2020 American Community Survey
+ 1.) 2016-2020 American Community Survey
  
  2.) 2021 EPA Walkability Score (https://catalog.data.gov/dataset/walkability-index1)
        -Converted from 2010 Census Block to 2020 Census tract via the weighted (by area) mean of walkability score in overlapping regions
