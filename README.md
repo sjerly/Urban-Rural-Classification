@@ -12,6 +12,7 @@
 
 **2026 Data Update**
  2026 File Uses the Following Data:
+ 
  1.) 2024 American Community Survey
  
  2.) 2021 EPA Walkability Score (https://catalog.data.gov/dataset/walkability-index1)
@@ -24,6 +25,7 @@
 
 **2020 Census Tract Update**
  2020 Census Tracts Uses the Following Data:
+ 
  1.) 2020 American Community Survey
  
  2.) 2021 EPA Walkability Score (https://catalog.data.gov/dataset/walkability-index1)
