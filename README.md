@@ -10,6 +10,16 @@
 
 -The remaining variables represent the data used to derive these values (as described in the linked manuscript).  The variables with the suffix "_t" are transformed and scaled for factor analysis.
 
+**2026 Data Update**
+ 2026 File Uses the Following Data:
+ 1.) 2024 American Community Survey
+ 
+ 2.) 2021 EPA Walkability Score (https://catalog.data.gov/dataset/walkability-index1)
+       -Converted from 2010 Census Block to 2020 Census tract via the weighted (by area) mean of walkability score in overlapping regions
+       -A special thanks to Dr Lili Manahan for her help with this
+       
+ 3.) 2021-2022 Census Tract PM2.5 Concentrations (https://data.cdc.gov/browse/select_dataset?tags=pm2.5)
+
 
 
 **2020 Census Tract Update**
